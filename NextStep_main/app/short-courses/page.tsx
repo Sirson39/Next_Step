@@ -143,7 +143,7 @@ export default function ShortCoursesPage() {
               <h1 className="text-4xl md:text-5xl font-bold mb-6">
                 Aged Care & <span className="text-primary-600">Short Courses</span>
               </h1>
-              <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+              <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
                 High-demand short courses that lead to well-paying jobs and permanent residency pathways. Start your
                 Australian career in growing industries with excellent job security.
               </p>
@@ -216,7 +216,7 @@ export default function ShortCoursesPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {courses.map((course, index) => (
               <AnimatedSection key={course.title} animation="scale-in" delay={index * 100}>
-                <Card className="h-full hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+                <Card className="h-full shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
                   <CardHeader>
                     <div className="flex justify-between items-start mb-2">
                       <Badge className={`${course.demand === "Very High" ? "bg-red-500" : "bg-orange-500"}`}>

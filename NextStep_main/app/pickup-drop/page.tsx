@@ -51,7 +51,7 @@ export default function PickupDropPage() {
               <h1 className="text-4xl md:text-5xl font-bold mb-6">
                 Airport Pickup & <span className="text-primary-600">Drop Service</span>
               </h1>
-              <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+              <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
                 Start your Australian journey with peace of mind. Professional, safe, and affordable airport transfers
                 for international students.
               </p>
@@ -185,7 +185,7 @@ export default function PickupDropPage() {
             {/* Service Features */}
             <AnimatedSection animation="slide-in-right">
               <div className="space-y-6">
-                <Card className="border-primary-200 bg-primary-50">
+                <Card className="border-primary-200 bg-primary-50 shadow-sm">
                   <CardContent className="p-6">
                     <div className="flex items-center space-x-4">
                       <div className="w-12 h-12 bg-primary-500 rounded-full flex items-center justify-center">
@@ -199,7 +199,7 @@ export default function PickupDropPage() {
                   </CardContent>
                 </Card>
 
-                <Card className="border-secondary-200 bg-secondary-50">
+                <Card className="border-secondary-200 bg-secondary-50 shadow-sm">
                   <CardContent className="p-6">
                     <div className="flex items-center space-x-4">
                       <div className="w-12 h-12 bg-secondary-500 rounded-full flex items-center justify-center">
@@ -213,7 +213,7 @@ export default function PickupDropPage() {
                   </CardContent>
                 </Card>
 
-                <Card className="border-accent-orange/30 bg-orange-50">
+                <Card className="border-accent-orange/30 bg-orange-50 shadow-sm">
                   <CardContent className="p-6">
                     <div className="flex items-center space-x-4">
                       <div className="w-12 h-12 bg-accent-orange rounded-full flex items-center justify-center">

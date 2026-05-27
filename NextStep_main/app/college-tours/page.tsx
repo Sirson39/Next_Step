@@ -115,7 +115,7 @@ export default function CollegeToursPage() {
               <h1 className="text-4xl md:text-5xl font-bold mb-6">
                 College Tours & <span className="text-primary-600">Course Information</span>
               </h1>
-              <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+              <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
                 Guided tours of Australia's top universities with detailed course information, admission requirements,
                 and scholarship opportunities. Make informed decisions about your education.
               </p>
@@ -167,7 +167,7 @@ export default function CollegeToursPage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {tourPackages.map((tour, index) => (
               <AnimatedSection key={tour.title} animation="scale-in" delay={index * 200}>
-                <Card className="h-full hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+                <Card className="h-full shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
                   <CardHeader>
                     <div className="flex justify-between items-start">
                       <CardTitle className="text-xl">{tour.title}</CardTitle>
@@ -201,7 +201,7 @@ export default function CollegeToursPage() {
                           ))}
                         </div>
                       </div>
-                      <Button className="w-full bg-gradient-to-r from-primary-500 to-secondary-500">
+                      <Button className="w-full bg-gradient-to-r from-primary-500 to-secondary-500 hover:from-primary-600 hover:to-secondary-600">
                         <Calendar className="w-4 h-4 mr-2" />
                         Book Tour
                       </Button>
@@ -231,7 +231,7 @@ export default function CollegeToursPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {colleges.map((college, index) => (
               <AnimatedSection key={college.name} animation="scale-in" delay={index * 100}>
-                <Card className="h-full hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+                <Card className="h-full shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
                   <div className="relative">
                     <img
                       src={college.image || "/placeholder.svg"}

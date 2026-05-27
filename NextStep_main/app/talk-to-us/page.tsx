@@ -42,7 +42,7 @@ export default function TalkToUsPage() {
               <h1 className="text-4xl md:text-5xl font-bold mb-6">
                 Let's Talk About Your <span className="text-primary-600">Australian Dreams</span>
               </h1>
-              <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+              <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
                 Free consultation with our experienced team. We understand your journey because we've walked the same
                 path.
               </p>
@@ -135,7 +135,7 @@ export default function TalkToUsPage() {
             <AnimatedSection animation="slide-in-right">
               <div className="space-y-8">
                 {/* Contact Methods */}
-                <Card>
+                <Card className="shadow-sm">
                   <CardHeader>
                     <CardTitle className="flex items-center">
                       <Phone className="w-5 h-5 mr-2 text-primary-600" />
@@ -168,7 +168,7 @@ export default function TalkToUsPage() {
                 </Card>
 
                 {/* Why Choose Our Consultation */}
-                <Card>
+                <Card className="shadow-sm">
                   <CardHeader>
                     <CardTitle>Why Our Consultation?</CardTitle>
                   </CardHeader>
@@ -205,7 +205,7 @@ export default function TalkToUsPage() {
                 </Card>
 
                 {/* Response Time */}
-                <Card className="bg-gradient-to-r from-primary-500 to-secondary-500 text-white">
+                <Card className="bg-gradient-to-r from-primary-500 to-secondary-500 text-white shadow-sm">
                   <CardContent className="p-6 text-center">
                     <Clock className="w-12 h-12 mx-auto mb-4" />
                     <h3 className="text-xl font-semibold mb-2">Quick Response Guarantee</h3>
