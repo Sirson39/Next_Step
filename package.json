@@ -1,8 +1,12 @@
 {
   "name": "nextstep_main",
   "version": "1.0.0",
-  "main": "index.js",
+  "private": true,
   "scripts": {
+    "dev": "npm --prefix ./NextStep_main run dev",
+    "build": "npm --prefix ./NextStep_main run build",
+    "start": "npm --prefix ./NextStep_main run start",
+    "lint": "npm --prefix ./NextStep_main run lint",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],

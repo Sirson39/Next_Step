@@ -13,10 +13,18 @@ interface AnimatedSectionProps {
 }
 
 export function AnimatedSection({ children, className, animation = "fade-in", delay = 0 }: AnimatedSectionProps) {
-  const [isVisible, setIsVisible] = useState(false)
+  const [isVisible, setIsVisible] = useState(true)
   const ref = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
+    const fallbackTimer = window.setTimeout(() => {
+      setIsVisible(true)
+    }, 100)
+
+    if (!("IntersectionObserver" in window)) {
+      return () => window.clearTimeout(fallbackTimer)
+    }
+
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
@@ -33,9 +41,11 @@ export function AnimatedSection({ children, className, animation = "fade-in", de
     }
 
     return () => {
+      window.clearTimeout(fallbackTimer)
       if (ref.current) {
         observer.unobserve(ref.current)
       }
+      observer.disconnect()
     }
   }, [delay])
 
